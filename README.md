@@ -12,7 +12,7 @@ You write one JSON file with the scenes: pictures, moving layers, text and trans
 
 **Needs:** Python 3 (standard library only), ffmpeg and ffprobe.
 
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-8A2BE2.svg) ![Language: Python](https://img.shields.io/badge/language-Python-blue.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-8A2BE2.svg) ![Language: Python](https://img.shields.io/badge/language-Python-blue.svg) ![Self-test](https://github.com/jenny-gecglr/scene-list-to-video/actions/workflows/selftest.yml/badge.svg)
 
 ## Try it, no pictures needed
 
