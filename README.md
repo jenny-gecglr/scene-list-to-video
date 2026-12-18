@@ -173,7 +173,7 @@ Copy the folder to `~/.claude/skills/scene-list-to-video`, then ask for somethin
 python scripts/selftest.py
 ```
 
-It paints its own pictures in a temporary folder, feeds the validator broken movie files, renders, and reads pixels back to check the wipe direction and the length. The last line is `SELFTEST OK 38/38`.
+It paints its own pictures in a temporary folder, feeds the validator broken movie files, renders, and reads pixels back to check the wipe direction and the length. The last line is `SELFTEST OK 42/42`.
 
 ## FAQ
 
